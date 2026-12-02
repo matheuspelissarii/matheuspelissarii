@@ -24,14 +24,14 @@ const matheus = {
         "Sistemas Embarcados"
     ],
 
-    gosto: "Entender como tudo funciona, do código ao circuito",
+    gosto: "Transformar ideia em algo que funciona de verdade",
 
     projetos: [
         "Braço robótico controlado por Arduino",
         "Robô LEGO que resolve labirintos"
     ],
 
-    procurando: "Estágio em software, embarcados ou áreas afins"
+    procurando: "Estágio em software, hardware, embarcados ou áreas afins"
 };
 ```
 
