@@ -62,15 +62,6 @@ Skills Complementares:
 
 ---
 
-## Skills Overview:
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SEU_USUARIO&theme=tokyonight" height="160" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SEU_USUARIO&theme=tokyonight" height="160" />
-</p>
-
----
-
 ## Contato:
 
 <p align="center">
