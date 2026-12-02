@@ -1,16 +1,49 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:0072FF&height=180&section=header&text=Matheus%20Pelissari%20Jordani&fontSize=34&fontColor=fff&animation=fadeIn&fontAlignY=35"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B3A,50:7A4E8C,100:E8985E&height=180&section=header&text=Matheus%20Pelissari%20Jordani&fontSize=34&fontColor=F5E6D3&animation=fadeIn&fontAlignY=35"/>
 </p>
 
 ---
 
 ## Sobre mim:
 
-Olá, eu sou o Matheus, estudante de Bacharelado em Engenharia de Computação na PUCPR, no 5º período. Tenho interesse em desenvolvimento de software, desenvolvimento de hardware e sistemas embarcados. Vim do Rio Grande do Sul para Curitiba em 2024 para cursar a graduação.
+<table>
+<tr>
+<td width="58%" valign="top">
 
-Gosto de entender como os sistemas funcionam por dentro, do código até o circuito. Ao longo da graduação, desenvolvi projetos que unem programação e eletrônica, como um braço robótico controlado por Arduino e um robô LEGO que resolve labirintos.
+```typescript
+const matheus = {
+    curso: "Engenharia de Computação @ PUCPR",
+    periodo: "5º período",
+    origem: "Rio Grande do Sul 🇧🇷",
+    local: "Curitiba, PR",
+    desde: 2024,
 
-Atualmente estou em busca de um estágio em desenvolvimento de software, sistemas embarcados ou áreas relacionadas.
+    interesses: [
+        "Desenvolvimento de Software",
+        "Desenvolvimento de Hardware",
+        "Sistemas Embarcados"
+    ],
+
+    gosto: "Entender como os sistemas funcionam por dentro, do código até o circuito",
+
+    projetos: [
+        "Braço robótico controlado por Arduino",
+        "Robô LEGO que resolve labirintos"
+    ],
+
+    procurando: "Estágio em desenvolvimento de software, sistemas embarcados ou áreas relacionadas"
+};
+```
+
+</td>
+
+<td width="42%" align="center">
+
+<img src="assets/coding-desk.gif" width="360"/>
+
+</td>
+</tr>
+</table>
 
 Principais Skills:
 - C
@@ -62,7 +95,16 @@ Skills Complementares:
 
 ---
 
-## Contato:
+## Skills Overview:
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SEU_USUARIO&theme=tokyonight" height="160" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SEU_USUARIO&theme=tokyonight" height="160" />
+</p>
+
+---
+
+## Conecte-se comigo:
 
 <p align="center">
   <a href="https://www.linkedin.com/in/matheuspelissarijordani/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -71,5 +113,5 @@ Skills Complementares:
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:0072FF&height=120&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B3A,50:7A4E8C,100:E8985E&height=120&section=footer"/>
 </p>
