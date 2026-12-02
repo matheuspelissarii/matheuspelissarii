@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B2236,55:7A4A66,100:E8935F&height=200&section=header&text=Matheus%20Pelissari%20Jordani&fontSize=36&fontColor=FFE9D6&animation=fadeIn&fontAlignY=35&desc=Software%20%7C%20Hardware%20%7C%20Sistemas%20Embarcados&descSize=16&descColor=FFD9B8&descAlignY=55"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B2236,55:7A4A66,100:E8935F&height=180&section=header&text=Matheus%20Pelissari%20Jordani&fontSize=36&fontColor=FFE9D6&animation=fadeIn&fontAlignY=45"/>
 </p>
 
 ---
@@ -10,15 +10,30 @@
 <tr>
 <td width="55%" valign="top">
 
-🎓 **Engenharia de Computação** @ PUCPR · 5º período
+```typescript
+const matheus = {
+    curso: "Engenharia de Computação @ PUCPR",
+    periodo: "5º período",
+    origem: "Rio Grande do Sul 🇧🇷",
+    local: "Curitiba, PR",
+    desde: 2024,
 
-📍 **Curitiba, PR** · vim do Rio Grande do Sul 🇧🇷 em 2024
+    interesses: [
+        "Desenvolvimento de Software",
+        "Desenvolvimento de Hardware",
+        "Sistemas Embarcados"
+    ],
 
-💡 **Foco:** software, hardware e sistemas embarcados
+    gosto: "Entender como tudo funciona, do código ao circuito",
 
-🔧 **Gosto de:** entender como tudo funciona, do código ao circuito
+    projetos: [
+        "Braço robótico controlado por Arduino",
+        "Robô LEGO que resolve labirintos"
+    ],
 
-🎯 **Procurando:** estágio em software, sistemas embarcados ou áreas afins
+    procurando: "Estágio em software, embarcados ou áreas afins"
+};
+```
 
 </td>
 <td width="45%" align="center">
@@ -28,10 +43,6 @@
 </td>
 </tr>
 </table>
-
-Sou estudante de Bacharelado em Engenharia de Computação na PUCPR, com interesse em desenvolvimento de software, desenvolvimento de hardware e sistemas embarcados. Gosto de entender como os sistemas funcionam por dentro, do código até o circuito, e é isso que me leva a projetos que misturam soldagem de PCB, microcontroladores e programação em C, Python e Java.
-
-Sou autodidata e busco constantemente evoluir tecnicamente. Estou em busca de um estágio em desenvolvimento de software, sistemas embarcados ou áreas relacionadas, onde possa aplicar e aprofundar esses conhecimentos em projetos reais e aprender com profissionais mais experientes.
 
 ---
 
