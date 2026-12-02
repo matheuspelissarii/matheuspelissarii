@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B3A,50:7A4E8C,100:E8985E&height=180&section=header&text=Matheus%20Pelissari%20Jordani&fontSize=34&fontColor=F5E6D3&animation=fadeIn&fontAlignY=35"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=7A4E8C&height=180&section=header&text=Matheus%20Pelissari%20Jordani&fontSize=34&fontColor=F5E6D3&animation=fadeIn&fontAlignY=35"/>
 </p>
 
 ---
@@ -8,7 +8,7 @@
 
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="62%" valign="top">
 
 ```typescript
 const matheus = {
@@ -24,22 +24,22 @@ const matheus = {
         "Sistemas Embarcados"
     ],
 
-    gosto: "Entender como os sistemas funcionam por dentro, do código até o circuito",
+    gosto: "Entender como tudo funciona, do código ao circuito",
 
     projetos: [
         "Braço robótico controlado por Arduino",
         "Robô LEGO que resolve labirintos"
     ],
 
-    procurando: "Estágio em desenvolvimento de software, sistemas embarcados ou áreas relacionadas"
+    procurando: "Estágio em software, embarcados ou áreas afins"
 };
 ```
 
 </td>
 
-<td width="42%" align="center">
+<td width="38%" align="center">
 
-<img src="https://raw.githubusercontent.com/matheuspelissarii/matheuspelissarii/main/assets/coding-desk.gif.gif" width="360"/>
+<img src="https://raw.githubusercontent.com/matheuspelissarii/matheuspelissarii/main/assets/coding-desk.gif.gif" width="220"/>
 
 </td>
 </tr>
@@ -108,10 +108,12 @@ Skills Complementares:
 
 <p align="center">
   <a href="https://www.linkedin.com/in/matheuspelissarijordani/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  &nbsp;
+  <a href="https://www.instagram.com/pelissari.matheus/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B3A,50:7A4E8C,100:E8985E&height=120&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=7A4E8C&height=120&section=footer"/>
 </p>
