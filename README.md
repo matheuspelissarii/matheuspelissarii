@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=7A4E8C&height=180&section=header&text=Matheus%20Pelissari%20Jordani&fontSize=34&fontColor=F5E6D3&animation=fadeIn&fontAlignY=35"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B2236,55:7A4A66,100:E8935F&height=200&section=header&text=Matheus%20Pelissari%20Jordani&fontSize=36&fontColor=FFE9D6&animation=fadeIn&fontAlignY=35&desc=Software%20%7C%20Hardware%20%7C%20Sistemas%20Embarcados&descSize=16&descColor=FFD9B8&descAlignY=55"/>
 </p>
 
 ---
@@ -8,64 +8,45 @@
 
 <table>
 <tr>
-<td width="62%" valign="top">
+<td width="55%" valign="top">
 
-```typescript
-const matheus = {
-    curso: "Engenharia de Computação @ PUCPR",
-    periodo: "5º período",
-    origem: "Rio Grande do Sul 🇧🇷",
-    local: "Curitiba, PR",
-    desde: 2024,
+🎓 **Engenharia de Computação** @ PUCPR · 5º período
 
-    interesses: [
-        "Desenvolvimento de Software",
-        "Desenvolvimento de Hardware",
-        "Sistemas Embarcados"
-    ],
+📍 **Curitiba, PR** · vim do Rio Grande do Sul 🇧🇷 em 2024
 
-    gosto: "Entender como tudo funciona, do código ao circuito",
+💡 **Foco:** software, hardware e sistemas embarcados
 
-    projetos: [
-        "Braço robótico controlado por Arduino",
-        "Robô LEGO que resolve labirintos"
-    ],
+🔧 **Gosto de:** entender como tudo funciona, do código ao circuito
 
-    procurando: "Estágio em software, embarcados ou áreas afins"
-};
-```
+🎯 **Procurando:** estágio em software, sistemas embarcados ou áreas afins
 
 </td>
+<td width="45%" align="center">
 
-<td width="38%" align="center">
-
-<img src="https://raw.githubusercontent.com/matheuspelissarii/matheuspelissarii/main/assets/coding-desk.gif.gif" width="220"/>
+<img src="https://raw.githubusercontent.com/matheuspelissarii/matheuspelissarii/main/assets/coding-desk.gif.gif" width="100%"/>
 
 </td>
 </tr>
 </table>
 
-Principais Skills:
-- C
-- Python
-- Java
-- Arduino
-- Sistemas Embarcados
-- Programação Orientada a Objetos
-- Inglês avançado
+Sou estudante de Bacharelado em Engenharia de Computação na PUCPR, com interesse em desenvolvimento de software, desenvolvimento de hardware e sistemas embarcados. Gosto de entender como os sistemas funcionam por dentro, do código até o circuito, e é isso que me leva a projetos que misturam soldagem de PCB, microcontroladores e programação em C, Python e Java.
 
-Skills Complementares:
-- Soldagem e montagem de PCB
-- Robótica
-- Algoritmos e lógica de programação
+Sou autodidata e busco constantemente evoluir tecnicamente. Estou em busca de um estágio em desenvolvimento de software, sistemas embarcados ou áreas relacionadas, onde possa aplicar e aprofundar esses conhecimentos em projetos reais e aprender com profissionais mais experientes.
 
 ---
 
-## Linguagens e Tecnologias:
+## Skills:
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,python,java,arduino" />
+  <img src="https://skillicons.dev/icons?i=c,python,java,arduino,vscode,pycharm&theme=dark" />
 </p>
+
+- **Linguagens:** C · Python · Java
+- **Hardware e embarcados:** Arduino · Sistemas Embarcados · Soldagem e montagem de PCB · Análise de circuitos · Sensores · Robótica · SolidWorks
+- **Software:** Programação Orientada a Objetos · Estruturas de dados · Algoritmos e lógica de programação · Persistência de dados
+- **Ferramentas:** VS Code · PyCharm · Arduino IDE
+- **Pessoais:** Resolução de problemas · Trabalho em equipe · Comunicação · Capacidade de adaptação · Autodidatismo
+- **Idiomas:** Inglês avançado
 
 ---
 
@@ -98,8 +79,8 @@ Skills Complementares:
 ## Skills Overview:
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SEU_USUARIO&theme=tokyonight" height="160" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SEU_USUARIO&theme=tokyonight" height="160" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=matheuspelissarii&theme=tokyonight" height="160" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=matheuspelissarii&theme=tokyonight" height="160" />
 </p>
 
 ---
@@ -115,5 +96,5 @@ Skills Complementares:
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=7A4E8C&height=120&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B2236,55:7A4A66,100:E8935F&height=120&section=footer"/>
 </p>
