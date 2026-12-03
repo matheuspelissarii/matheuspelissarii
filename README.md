@@ -8,7 +8,7 @@
 
 <table>
 <tr>
-<td width="45%" valign="top">
+<td width="50%" valign="top">
 
 ```typescript
 const matheus = {
@@ -36,7 +36,7 @@ const matheus = {
 ```
 
 </td>
-<td width="55%" align="center">
+<td width="50%" align="center">
 
 <img src="https://raw.githubusercontent.com/matheuspelissarii/matheuspelissarii/main/assets/coding-desk.gif.gif" width="640"/>
 
