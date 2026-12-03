@@ -1,14 +1,6 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B2236,55:7A4A66,100:E8935F&height=180&section=header&text=Matheus%20Pelissari%20Jordani&fontSize=36&fontColor=FFE9D6&animation=fadeIn&fontAlignY=45"/>
-</p>
-
----
-
-## About me:
-
 <table>
 <tr>
-<td width="55%" valign="top">
+<td width="45%" valign="top">
 
 ```typescript
 const matheus = {
@@ -31,81 +23,15 @@ const matheus = {
         "LEGO robot that solves mazes"
     ],
 
-    lookingFor: "Internship in software, hardware, embedded systems or related areas"
+    lookingFor: "Internship in software, embedded or related areas"
 };
 ```
 
 </td>
-<td width="45%" align="center">
+<td width="55%" align="center">
 
-<img src="https://raw.githubusercontent.com/matheuspelissarii/matheuspelissarii/main/assets/coding-desk.gif.gif" width="100%"/>
+<img src="https://raw.githubusercontent.com/matheuspelissarii/matheuspelissarii/main/assets/coding-desk.gif.gif" width="560"/>
 
 </td>
 </tr>
 </table>
-
----
-
-## Skills:
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,python,java,arduino,vscode,pycharm&theme=dark" />
-</p>
-
-- **Languages:** C · Python · Java
-- **Hardware and embedded:** Arduino · Embedded Systems · PCB soldering and assembly · Circuit analysis · Sensors · Robotics · SolidWorks
-- **Software:** Object-Oriented Programming · Data Structures · Algorithms and programming logic · Data persistence
-- **Tools:** VS Code · PyCharm · Arduino IDE
-- **Soft skills:** Problem solving · Teamwork · Communication · Adaptability · Self-taught learning
-- **Languages (spoken):** Advanced English
-
----
-
-## Projects:
-
-- **[Robotic Arm: Solving the Tower of Hanoi](LINK)**
-  Robotic arm that solves the Tower of Hanoi automatically. PCB soldering, mechanical assembly with servo motors, and hardware-software integration.
-  `C` `Arduino Nano` `PCB` `Servo motors`
-
-- **[Autonomous Maze Robot](LINK)**
-  LEGO robot that runs through a maze to the end and returns to the starting point, using a color sensor to decide each move.
-  `Python` `LEGO SPIKE`
-
-- **[PetShop Manager](LINK)**
-  Desktop application for registering pet owners and pets, with a graphical interface and data saved to a file.
-  `Java` `Swing` `OOP`
-
-- **[Image to ASCII Converter](LINK)**
-  Program that turns an image into ASCII art, built in two versions.
-  `C` `Python`
-
----
-
-## Education:
-
-- **Bachelor's Degree in Computer Engineering** → Pontifical Catholic University of Paraná (PUCPR)
-
----
-
-## Skills Overview:
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=matheuspelissarii&theme=tokyonight" height="160" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=matheuspelissarii&theme=tokyonight" height="160" />
-</p>
-
----
-
-## Connect with me:
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/matheuspelissarijordani/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  &nbsp;
-  <a href="https://www.instagram.com/pelissari.matheus/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B2236,55:7A4A66,100:E8935F&height=120&section=footer"/>
-</p>
