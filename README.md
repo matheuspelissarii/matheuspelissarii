@@ -4,7 +4,7 @@
 
 ---
 
-## Sobre mim:
+## About me:
 
 <table>
 <tr>
@@ -12,26 +12,26 @@
 
 ```typescript
 const matheus = {
-    curso: "Engenharia de Computação @ PUCPR",
-    periodo: "5º período",
-    origem: "Caxias do Sul, RS",
-    local: "Curitiba, PR",
-    desde: 2024,
+    degree: "Computer Engineering @ PUCPR",
+    semester: "5th semester",
+    hometown: "Caxias do Sul, RS",
+    location: "Curitiba, PR",
+    since: 2024,
 
-    interesses: [
-        "Desenvolvimento de Software",
-        "Desenvolvimento de Hardware",
-        "Sistemas Embarcados"
+    interests: [
+        "Software Development",
+        "Hardware Development",
+        "Embedded Systems"
     ],
 
-    gosto: "Transformar ideia em algo que funciona de verdade",
+    passion: "Turning ideas into things that actually work",
 
-    projetos: [
-        "Braço robótico controlado por Arduino",
-        "Robô LEGO que resolve labirintos"
+    projects: [
+        "Arduino-controlled robotic arm",
+        "LEGO robot that solves mazes"
     ],
 
-    procurando: "Estágio em software, hardware, embarcados ou áreas afins"
+    lookingFor: "Internship in software, hardware, embedded systems or related areas"
 };
 ```
 
@@ -52,38 +52,38 @@ const matheus = {
   <img src="https://skillicons.dev/icons?i=c,python,java,arduino,vscode,pycharm&theme=dark" />
 </p>
 
-- **Linguagens:** C · Python · Java
-- **Hardware e embarcados:** Arduino · Sistemas Embarcados · Soldagem e montagem de PCB · Análise de circuitos · Sensores · Robótica · SolidWorks
-- **Software:** Programação Orientada a Objetos · Estruturas de dados · Algoritmos e lógica de programação · Persistência de dados
-- **Ferramentas:** VS Code · PyCharm · Arduino IDE
-- **Pessoais:** Resolução de problemas · Trabalho em equipe · Comunicação · Capacidade de adaptação · Autodidatismo
-- **Idiomas:** Inglês avançado
+- **Languages:** C · Python · Java
+- **Hardware and embedded:** Arduino · Embedded Systems · PCB soldering and assembly · Circuit analysis · Sensors · Robotics · SolidWorks
+- **Software:** Object-Oriented Programming · Data Structures · Algorithms and programming logic · Data persistence
+- **Tools:** VS Code · PyCharm · Arduino IDE
+- **Soft skills:** Problem solving · Teamwork · Communication · Adaptability · Self-taught learning
+- **Languages (spoken):** Advanced English
 
 ---
 
-## Projetos:
+## Projects:
 
-- **[Braço Robótico: Resolução da Torre de Hanói](LINK)**
-  Braço robótico que resolve a Torre de Hanói automaticamente. Soldagem da PCB, montagem mecânica com servomotores e integração entre hardware e software.
-  `C` `Arduino Nano` `PCB` `Servomotores`
+- **[Robotic Arm: Solving the Tower of Hanoi](LINK)**
+  Robotic arm that solves the Tower of Hanoi automatically. PCB soldering, mechanical assembly with servo motors, and hardware-software integration.
+  `C` `Arduino Nano` `PCB` `Servo motors`
 
-- **[Robô Autônomo de Labirinto](LINK)**
-  Robô LEGO que percorre um labirinto até o final e retorna ao ponto de partida, usando um sensor de cor para decidir cada movimento.
+- **[Autonomous Maze Robot](LINK)**
+  LEGO robot that runs through a maze to the end and returns to the starting point, using a color sensor to decide each move.
   `Python` `LEGO SPIKE`
 
 - **[PetShop Manager](LINK)**
-  Aplicação desktop para cadastro de tutores e pets, com interface gráfica e dados salvos em arquivo.
-  `Java` `Swing` `POO`
+  Desktop application for registering pet owners and pets, with a graphical interface and data saved to a file.
+  `Java` `Swing` `OOP`
 
-- **[Conversor de imagem para ASCII](LINK)**
-  Programa que transforma uma imagem em arte ASCII, feito em duas versões.
+- **[Image to ASCII Converter](LINK)**
+  Program that turns an image into ASCII art, built in two versions.
   `C` `Python`
 
 ---
 
-## Formação:
+## Education:
 
-- **Bacharelado em Engenharia de Computação** → Pontifícia Universidade Católica do Paraná (PUCPR)
+- **Bachelor's Degree in Computer Engineering** → Pontifical Catholic University of Paraná (PUCPR)
 
 ---
 
@@ -96,7 +96,7 @@ const matheus = {
 
 ---
 
-## Conecte-se comigo:
+## Connect with me:
 
 <p align="center">
   <a href="https://www.linkedin.com/in/matheuspelissarijordani/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
