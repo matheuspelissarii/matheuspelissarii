@@ -14,7 +14,7 @@
 const matheus = {
     curso: "Engenharia de Computação @ PUCPR",
     periodo: "5º período",
-    origem: "Rio Grande do Sul 🇧🇷",
+    origem: "Caxias do Sul, RS",
     local: "Curitiba, PR",
     desde: 2024,
 
