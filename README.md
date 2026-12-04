@@ -38,7 +38,7 @@ const matheus = {
 </td>
 <td width="38%" align="center" valign="middle">
 
-<img src="https://raw.githubusercontent.com/matheuspelissarii/matheuspelissarii/main/assets/coding-desk.gif" width="100%"/>
+<img src="https://raw.githubusercontent.com/matheuspelissarii/matheuspelissarii/main/assets/coding-desk.gif.gif" width="100%"/>
 
 </td>
 </tr>
