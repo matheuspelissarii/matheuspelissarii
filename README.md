@@ -24,12 +24,12 @@ const matheus = {
         "Embedded Systems"
     ],
 
-    passion: "Turning ideas into things that actually work",
-
-    projects: [
-        "Arduino-controlled robotic arm",
-        "LEGO robot that solves mazes"
+    spokenLanguages: [
+        "Portuguese (Native)",
+        "English (Advanced)"
     ],
+
+    passion: "Turning ideas into things that actually work",
 
     lookingFor: "Internship in software, hardware or embedded systems"
 };
@@ -57,26 +57,25 @@ const matheus = {
 - **Software:** Object-Oriented Programming · Data Structures · Algorithms and programming logic · Data persistence
 - **Tools:** Git · GitHub · VS Code · PyCharm · Arduino IDE · SolidWorks
 - **Soft skills:** Problem solving · Teamwork · Communication · Adaptability · Self-taught learning
-- **Spoken languages:** Portuguese (Native) · English (Advanced)
 
 ---
 
-## Projects:
+## Main Projects:
 
 - **[Robotic Arm: Solving the Tower of Hanoi](LINK)**
   Robotic arm that solves the Tower of Hanoi automatically. PCB soldering, mechanical assembly with servo motors, and hardware-software integration.
   `C` `Arduino Nano` `PCB` `Servo motors`
 
-- **[Autonomous Maze Robot](LINK)**
-  LEGO robot that runs through a maze to the end and returns to the starting point, using a color sensor to decide each move.
-  `Python` `LEGO SPIKE`
+- **[Hangman](https://github.com/matheuspelissarii/hangman-python-c)**
+  Classic hangman word-guessing game built with Python and C.
+  `Python` `C`
 
 - **[PetShop Manager](LINK)**
   Desktop application for registering pet owners and pets, with a graphical interface and data saved to a file.
   `Java` `Swing` `OOP`
 
 - **[Image to ASCII Converter](LINK)**
-  Program that turns an image into ASCII art
+  Program that turns an image into ASCII art.
   `C` `Python`
 
 ---
