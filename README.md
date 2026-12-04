@@ -62,7 +62,7 @@ const matheus = {
 
 ## Main Projects:
 
-- **[Robotic Arm: Solving the Tower of Hanoi](LINK)**
+- **[Robotic Arm: Solving the Tower of Hanoi](https://github.com/matheuspelissarii/tower-of-hanoi-robotic-arm)**
   Robotic arm that solves the Tower of Hanoi automatically. PCB soldering, mechanical assembly with servo motors, and hardware-software integration.
   `C` `Arduino Nano` `PCB` `Servo motors`
 
@@ -70,11 +70,11 @@ const matheus = {
   Classic hangman word-guessing game built with Python and C.
   `Python` `C`
 
-- **[PetShop Manager](LINK)**
+- **[PetShop Manager](https://github.com/matheuspelissarii/pet-shop-registry)**
   Desktop application for registering pet owners and pets, with a graphical interface and data saved to a file.
   `Java` `Swing` `OOP`
 
-- **[Image to ASCII Converter](LINK)**
+- **[Image to ASCII Converter](https://github.com/matheuspelissarii/image-to-ascii-art-c)**
   Program that turns an image into ASCII art.
   `C` `Python`
 
