@@ -8,7 +8,7 @@
 
 <table>
 <tr>
-<td width="55%" valign="top">
+<td width="62%" valign="middle">
 
 ```typescript
 const matheus = {
@@ -31,14 +31,14 @@ const matheus = {
         "LEGO robot that solves mazes"
     ],
 
-    lookingFor: "Internship in software, hardware, embedded systems or related areas"
+    lookingFor: "Internship in software, hardware or embedded systems"
 };
 ```
 
 </td>
-<td width="45%" align="center">
+<td width="38%" align="center" valign="middle">
 
-<img src="https://raw.githubusercontent.com/matheuspelissarii/matheuspelissarii/main/assets/coding-desk.gif.gif" width="100%"/>
+<img src="https://raw.githubusercontent.com/matheuspelissarii/matheuspelissarii/main/assets/coding-desk.gif" width="100%"/>
 
 </td>
 </tr>
