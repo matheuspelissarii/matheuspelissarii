@@ -76,7 +76,7 @@ const matheus = {
   `Java` `Swing` `OOP`
 
 - **[Image to ASCII Converter](LINK)**
-  Program that turns an image into ASCII art, built in two versions.
+  Program that turns an image into ASCII art
   `C` `Python`
 
 ---
