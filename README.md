@@ -49,15 +49,15 @@ const matheus = {
 ## Skills:
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,python,java,arduino,vscode,pycharm&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=c,python,java,matlab,arduino,git,github,vscode,pycharm&theme=dark" />
 </p>
 
-- **Languages:** C · Python · Java
-- **Hardware and embedded:** Arduino · Embedded Systems · PCB soldering and assembly · Circuit analysis · Sensors · Robotics · SolidWorks
+- **Languages:** C · Python · Java · MATLAB
+- **Hardware and embedded:** Arduino · Embedded Systems · PCB soldering and assembly · Circuit analysis · Sensors · Robotics
 - **Software:** Object-Oriented Programming · Data Structures · Algorithms and programming logic · Data persistence
-- **Tools:** VS Code · PyCharm · Arduino IDE
+- **Tools:** Git · GitHub · VS Code · PyCharm · Arduino IDE · SolidWorks
 - **Soft skills:** Problem solving · Teamwork · Communication · Adaptability · Self-taught learning
-- **Languages (spoken):** Advanced English
+- **Spoken languages:** Portuguese (Native) · English (Advanced)
 
 ---
 
