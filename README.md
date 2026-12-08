@@ -70,7 +70,7 @@ const matheus = {
   Classic hangman word-guessing game built with Python and C.
   `Python` `C`
 
-- **[PetShop Manager](https://github.com/matheuspelissarii/pet-shop-registry)**
+- **[PetShop Manager (CRUD)](https://github.com/matheuspelissarii/pet-shop-registry)**
   Desktop application for registering pet owners and pets, with a graphical interface and data saved to a file.
   `Java` `Swing` `OOP`
 
