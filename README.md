@@ -21,7 +21,7 @@ const matheus = {
     interests: [
         "Software Development",
         "Hardware Development",
-        "Embedded Systems"
+        "Embedded Systems",
         "Machine Learning"
     ],
 
@@ -104,7 +104,9 @@ const matheus = {
   <a href="https://www.instagram.com/pelissari.matheus/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 </p>
 
----
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=matheuspelissarii&label=views&color=7A4A66&labelColor=1B2236&style=flat-square" alt="Profile views"/>
+</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B2236,55:7A4A66,100:E8935F&height=120&section=footer"/>
