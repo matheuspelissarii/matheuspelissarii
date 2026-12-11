@@ -66,6 +66,10 @@ const matheus = {
   Robotic arm that solves the Tower of Hanoi automatically. PCB soldering, mechanical assembly with servo motors, and hardware-software integration.
   `C` `Arduino Nano` `PCB` `Servo motors`
 
+- **[CNN Image Classifier (CIFAR-10)](https://github.com/matheuspelissarii/machine-learning-image-classification)**
+  Convolutional Neural Network built from scratch with PyTorch to classify CIFAR-10 images into 10 categories, covering data exploration, training and evaluation on unseen images.
+  `Python` `PyTorch` `Torchvision` `Jupyter`
+
 - **[Hangman](https://github.com/matheuspelissarii/hangman-python-c)**
   Classic hangman word-guessing game built with Python and C.
   `Python` `C`
