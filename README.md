@@ -22,6 +22,7 @@ const matheus = {
         "Software Development",
         "Hardware Development",
         "Embedded Systems"
+        "Machine Learning"
     ],
 
     spokenLanguages: [
