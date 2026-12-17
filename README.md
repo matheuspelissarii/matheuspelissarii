@@ -16,7 +16,7 @@ const matheus = {
     semester: "5th semester",
     hometown: "Caxias do Sul, RS",
     location: "Curitiba, PR",
-    since: 2024,
+    since: 2025,
 
     interests: [
         "Software Development",
